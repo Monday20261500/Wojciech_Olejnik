@@ -1,0 +1,5 @@
+Diagram wymaga poprawy.
+W klasach Student i Teacher powielone atrybuty firstname i surname z klasy bazowej!
+Zadna z relacji umieszczonych na diagramie nie jset nazwana.
+Kierunek relacji uogólnienia zaznaczony nieprawidłowo (odwrotnie).
+Relacje Course - Student oraz Course - Teacher powinny byc relacjami dwukierunkowymi - trzeba je odpwoiednio nazwać
